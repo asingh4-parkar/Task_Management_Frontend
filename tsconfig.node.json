@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    // Crucial inclusion for 'process' type definitions
+    "types": ["node"] 
+  },
+  "include": [
+    // Vite looks for its config file here
+    "vite.config.ts"
+  ]
+}
